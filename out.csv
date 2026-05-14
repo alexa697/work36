@@ -1,0 +1,4 @@
+host,ip,status,checked_at
+example.com,93.184.216.34,valid,2026-05-14T22:40:42.615360Z
+test.local,127.0.0.1,valid,2026-05-14T22:40:42.616323Z
+bad-ip,,invalid,2026-05-14T22:40:42.617613Z
