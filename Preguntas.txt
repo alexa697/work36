@@ -1,0 +1,19 @@
+¿Qué ventaja tiene validar IPs antes de guardar?
+Validar las direcciones IP antes de guardarlas tiene la ventaja de mantener la integridad y calidad de los datos, 
+ya que evita almacenar información incorrecta o malformada, como direcciones inexistentes. 
+Esto ayuda a prevenir errores en procesos posteriores, como conexiones de red, análisis de registros o automatización de tareas, 
+además de mejorar la seguridad y permitir identificar registros válidos e inválidos de manera más clara.
+
+¿Qué problemas de encoding podrían aparecer con hosts no ASCII y cómo mitigarlos?
+pueden surgir problemas cuando los hosts contienen caracteres no ASCII, como letras acentuadas o símbolos Unicode, 
+por ejemplo en dominios como “café.com” o “mañana.net”. 
+Estos problemas pueden causar errores de lectura, caracteres corruptos o incompatibilidades entre sistemas operativos. 
+Para mitigarlos, es recomendable utilizar UTF-8 de forma consistente, 
+normalizar el texto y manejar adecuadamente los errores de codificación.
+
+¿Cómo cambiarías el script si el archivo de entrada tuviera millones de filas?
+Si el archivo de entrada tuviera millones de filas, el script debería modificarse para trabajar de manera más eficiente en memoria y 
+rendimiento. 
+En lugar de cargar todo el JSON al mismo tiempo, sería mejor procesar los registros línea por línea y escribir el CSV de forma incremental. 
+También convendría reducir la cantidad de logs generados, manejar errores sin detener el proceso completo y utilizar técnicas de 
+paralelización o formatos de datos más eficientes para grandes volúmenes de información.
